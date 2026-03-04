@@ -1,18 +1,18 @@
 /**
- * Framework7 1.6.4
+ * Framework7 1.7.1
  * Full featured mobile HTML framework for building iOS & Android apps
  * 
  * Google Material Theme
  *
  * http://framework7.io/
  * 
- * Copyright 2017, Vladimir Kharlampidi
+ * Copyright 2018, Vladimir Kharlampidi
  * The iDangero.us
  * http://www.idangero.us/
  * 
  * Licensed under MIT
  * 
- * Released on: May 31, 2017
+ * Released on: April 7, 2018
  */
 html,
 body,
@@ -8352,6 +8352,10 @@ html:not(.ios):not(.android) .data-table tbody tr:hover {
 .data-table th.checkbox-cell + th,
 .data-table td.checkbox-cell + th {
   padding-left: 12px;
+}
+.data-table th.checkbox-cell label + span,
+.data-table td.checkbox-cell label + span {
+  padding-left: 8px;
 }
 .data-table th.actions-cell,
 .data-table td.actions-cell {
